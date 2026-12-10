@@ -99,9 +99,9 @@ ul, ol {
 
 .photo {
     flex: 0 0 auto;
-    width: 210px;
-    height: 210px;
-    border-radius: 50%;
+    width: 240px;
+    height: 320px;
+    border-radius: 6px;
     object-fit: cover;
     object-position: 50% 25%;
     box-shadow: 0 0 0 1px var(--rule);
@@ -328,8 +328,8 @@ footer {
     }
 
     .photo {
-        width: 150px;
-        height: 150px;
+        width: 180px;
+        height: 240px;
     }
 
     .rows li {
